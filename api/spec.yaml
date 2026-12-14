@@ -1,0 +1,79 @@
+paths:
+  /ld2/searchhelp:
+    get:
+      operationId: ld2_get__searchhelp
+      responses:
+        "200":
+          description: JSON response
+        "401":
+          description: Authentication or permission denied
+  /ld2/query/{id}:
+    get:
+      operationId: query_get__id
+      responses:
+        "200":
+          description: JSON response
+        "401":
+          description: Authentication or permission denied
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+    patch:
+      operationId: query_patch__id
+      responses:
+        "200":
+          description: JSON response
+        "401":
+          description: Authentication or permission denied
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
+    delete:
+      operationId: query_delete__id
+      responses:
+        "200":
+          description: JSON response
+        "401":
+          description: Authentication or permission denied
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+  /ld2/query:
+    get:
+      operationId: query_get__
+      responses:
+        "200":
+          description: JSON response
+        "401":
+          description: Authentication or permission denied
+    post:
+      operationId: query_post__
+      responses:
+        "200":
+          description: JSON response
+        "401":
+          description: Authentication or permission denied
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
+components: {}
