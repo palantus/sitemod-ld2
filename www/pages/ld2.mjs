@@ -4,6 +4,7 @@ import LD2Reader from "../libs/ld2reader.mjs"
 import "../components/action-bar.mjs"
 import "../components/action-bar-item.mjs"
 import "../components/tablebrowser.mjs"
+import "../components/data-table.mjs"
 import "../components/ld2-queries.mjs"
 import "../components/field.mjs"
 import api from "../system/api.mjs"
@@ -42,13 +43,14 @@ template.innerHTML = `
         border-top: 1px solid gray;
     }
     
-    #fileoverviewtab th, #fileoverviewtab td {
+    #fileoverviewtab td {
         padding-left: 8px;
         padding-right: 8px;
         text-align: left;
         border-bottom: 1px solid gray;
         padding-top: 4px;
     }
+    #fileoverviewtab th{text-align: left;}
     
     #fileoverviewtab td:last-child, #fileoverviewtab th:last-child{
       text-align: right;
@@ -89,7 +91,7 @@ template.innerHTML = `
       <button id="downloadFile" class="styled hidden">Download</button>
       <div id="flex">
         <div id="left">
-          <table id="fileoverviewtab">
+          <data-table><table id="fileoverviewtab">
             <thead>
               <tr>
               <th>Table</th>
@@ -98,7 +100,7 @@ template.innerHTML = `
             </thead>
             <tbody>
             </tbody>
-          </table>
+          </table></data-table>
           <br><br><br><br><br><br><br><br>
         </div>
         <div id="right" class="hidden">
