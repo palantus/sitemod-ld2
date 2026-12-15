@@ -22,9 +22,6 @@ template.innerHTML = `
         position: relative;
         height: calc(100% - 20px);
     }
-    h1{
-      margin-bottom: 5px;
-    }
     #fileinput{
       padding-bottom: 5px;
       margin-top: 10px;
@@ -81,7 +78,6 @@ template.innerHTML = `
   </style>
 
   <div id="container">
-    <h1>Inspect ld2 file</h1>
     <div id="controls">
       <input type="file" id="fileinput" multiple />
     </div>
@@ -352,7 +348,6 @@ class Element extends HTMLElement {
     this.attemptLoadParmFile();
     if(this.hasAttribute("hidecontrols")){
       this.shadowRoot.getElementById("controls").classList.toggle("hidden", true)
-      this.shadowRoot.querySelector("h1").classList.toggle("hidden", true)
     } else {
       setPageTitle("Inspect LD2")
     }
